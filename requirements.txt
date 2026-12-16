@@ -1,0 +1,7 @@
+# check_text_metrics.py 检测 .md / .txt 时零第三方依赖；
+# 仅在需要检测 .docx 或生成 Word 文档时安装 python-docx：
+python-docx>=1.1.0
+
+# 仅在需要运行 local_neural_detect.py（本地离线神经网络逐段检测）时安装：
+torch>=2.0.0
+transformers>=4.36.0
